@@ -1,4 +1,4 @@
-import "./w.js";
+import "./w2.js";
 import zzfx from "./ZzFXMicro.min.js";
 import { map1 as originalMap1, map2 as originalMap2 } from "./maps/maps.js";
 import spritesheet from "./assets/spritesheet.png";
@@ -838,7 +838,8 @@ function showStartMenu() {
     cursor: "pointer",
     zIndex: "9999",
   });
-  overlay.innerHTML = "Black Cat in 2.5D world<br>Paws are collectable, but time is limited<br>Use WASD to move, Space to jump<br>Collect all paws to win or use all time<br>Jump from jump platforms, jumps higher<br>and use teleports to move between dimensions!";
+  overlay.innerHTML =
+    "Black Cat in 2.5D world<br>Paws are collectable, but time is limited<br>Use WASD to move, Space to jump<br>Collect all paws to win or use all time<br>Jump from jump platforms, jumps higher<br>and use teleports to move between dimensions!";
 
   const parent = canvas.parentElement || document.body;
   if (parent === document.body) {
